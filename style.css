@@ -1,0 +1,28 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: black;
+}
+
+h1, p {
+  background-color: rgb(180, 180, 20);
+  border: 2px solid rgb(190, 74, 74);
+  padding: 10px;
+}
+
+#heading {
+    color: black;
+}
+
+.paragraph {
+    color: aqua;
+    background-color: blue;
+
+}
+button {
+  background-color: orange;
+  border-radius: 5px;
+  cursor: pointer;
+}
